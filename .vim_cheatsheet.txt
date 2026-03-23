@@ -1,0 +1,84 @@
+================================================================================
+ VIM CHEATSHEET
+================================================================================
+
+── NAVIGATION ──────────────────────────────────────────────────────────────────
+  <leader>f        open FZF file finder
+  <leader>b        open buffer list
+  <leader>bn       next buffer
+  <leader>bp       previous buffer
+  <leader>bd       delete buffer
+  <leader>g        show changed git files
+  <leader>w        switch windows
+  <leader>l        search lines
+  <leader>t        search with Ag
+  <leader>n        toggle NERDTree
+  <leader>nf       reveal current file in NERDTree
+  <leader><leader> EasyMotion trigger
+
+── SPLITS ───────────────────────────────────────────────────────────────────────
+  Ctrl+h/j/k/l     move between splits
+  :sp              horizontal split
+  :vsp             vertical split
+  <leader>q        close window
+
+── EDITING ──────────────────────────────────────────────────────────────────────
+  <leader>p        paste without clobbering register
+  Y                yank to end of line
+  J / K (visual)   move selection down / up
+  gcc              toggle comment (line)
+  gc   (visual)    toggle comment (selection)
+  ys{motion}{c}    surround with character
+  cs{old}{new}     change surrounding character
+  ds{char}         delete surrounding character
+  <leader>s        save file
+  <leader>h        clear search highlight
+
+── SEARCH & MOTION ──────────────────────────────────────────────────────────────
+  /                fuzzy search in buffer
+  n / N            next / prev match (centred)
+  Ctrl+d / Ctrl+u  half-page down / up (centred)
+
+── FOLDING ──────────────────────────────────────────────────────────────────────
+  <Tab>            toggle fold under cursor
+  <leader>zo       open all folds
+  <leader>zc       close all folds
+  zj / zk          jump to next / prev fold
+
+── LSP / COC ────────────────────────────────────────────────────────────────────
+  gd               go to definition
+  gy               go to type definition
+  gi               go to implementation
+  gr               show references
+  K                hover docs
+  <leader>rn       rename symbol
+  <leader>ca       code action
+  <leader>cf       quick fix
+  [d / ]d          prev / next diagnostic
+  <leader>cd       show diagnostics list
+  <leader>F        format selection
+  Tab / S-Tab      cycle completion
+  Enter            confirm completion
+  Ctrl+Space       trigger completion manually
+
+── GIT ──────────────────────────────────────────────────────────────────────────
+  <leader>gb       git blame
+  <leader>gs       git status
+  <leader>gd       diff current file
+  <leader>gc       git commit
+  <leader>gp       git push
+  <leader>gl       git log graph
+  <leader>gh       open file on GitHub
+  ]h / [h          next / prev hunk
+  <leader>hs       stage hunk
+  <leader>hu       undo hunk
+  <leader>hv       preview hunk
+
+── RUN & TOOLS ──────────────────────────────────────────────────────────────────
+  F5               run current file
+  <leader>ut       toggle undo tree
+  <leader>im       preview image with chafa
+  <leader>?        show this cheatsheet
+  Esc (terminal)   exit terminal mode
+
+================================================================================
